@@ -1,0 +1,47 @@
+{
+  "agent_name": "LinkedIn Post Generator Agent",
+  "agent_id": "698bf2547555c8747a892fc8",
+  "agent_purpose": "linkedin_post_generator",
+  "description": "Generates LinkedIn posts with engagement hooks, CTAs, and matching images",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "LinkedIn Post Generator Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": "2026-02-11T03:10:08.390245",
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "{\n  \"post_text\": \"Stop chasing perfection. Start embracing progress.\n\nA year ago, I waited weeks to launch my first LinkedIn post. I tweaked, edited, and doubted. When I finally hit 'post,' the real growth began\u2014not when it was perfect, but when it was DONE.\n\nHere\u2019s what I learned along the way:\n\nEvery post is a step forward.\nYour audience values authenticity over perfection.\nFeedback is more useful than overthinking.\nMomentum matters more than flawless execution.\nPerfectionism kills creativity\u2014progress fuels connection.\n\nIt\u2019s your turn. What \u2018imperfect\u2019 idea will you share today?\n\nLet\u2019s celebrate progress together. Drop your story or thoughts below.\n\n#ProgressOverPerfection #LinkedInGrowth #AuthenticityMatters #CareerDevelopment\",\n  \"image_prompt\": \"A clean, modern LinkedIn graphic showing an upward arrow made of stepping stones representing progress. The stones are labeled with words like 'authenticity,' 'feedback,' and 'momentum.' Professional color scheme, minimalist design, bold text overlay: 'Progress Over Perfection.' Friendly, inviting, and conceptual for a professional audience.\",\n  \"character_count\": 276,\n  \"hashtags\": [\"ProgressOverPerfection\", \"LinkedInGrowth\", \"AuthenticityMatters\", \"CareerDevelopment\"],\n  \"hook\": \"Stop chasing perfection. Start embracing progress.\",\n  \"cta\": \"It\u2019s your turn. What \u2018imperfect\u2019 idea will you share today? Let\u2019s celebrate progress together. Drop your story or thoughts below.\",\n  \"image_url\": \"https://url-shortner.studio.lyzr.ai/89620021\"\n}",
+  "test_error": "Response not valid JSON: Invalid control character at: line 2 column 67 (char 68)",
+  "actual_test_response": {
+    "raw_text": "Here\u2019s a high-engagement LinkedIn post on \u201cHow AI is Transforming the Future of Work,\u201d accompanied by a professional, eye-catching image to maximize scroll-stopping power:\n\n---\n\n**AI is not just changing the workplace\u2014it's redefining it entirely! \u26a1\ufe0f**\n\nFrom automating repetitive tasks to revolutionizing how we collaborate, Artificial Intelligence is the catalyst behind a future of work we\u2019re still learning to imagine. In my career journey, I've seen processes transform and new roles emerge, as companies embrace intelligent automation and data-driven decisions for the first time.\n\nHere\u2019s how AI is shaping tomorrow\u2019s workforce:\n- Automating manual, repetitive tasks\u2014freeing up teams for creative and strategic work\n- Elevating decision-making through real-time insights and predictive analytics\n- Enabling seamless remote collaboration with smart tools\n- Creating new career paths in AI ethics, prompt engineering, and data stewardship\n- Personalizing employee learning and development\n\nThe key takeaway? Adaptability and continuous learning will be the most in-demand skills of the AI-powered era.\n\nHow is AI transforming your industry or daily work? Share your experience below \u2014 let\u2019s discuss!\n\n#FutureOfWork #ArtificialIntelligence #DigitalTransformation #AIinBusiness #Innovation\n\n---\n\n**Professional Image:**\nClick or download below to use with your post:![AI is Shaping the Future of Work - Professional LinkedIn Image](https://url-shortner.studio.lyzr.ai/fb0a1426)\n\nLet me know if you\u2019d like variations or further customization!"
+  },
+  "test_passed": false
+}

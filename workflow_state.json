@@ -1,0 +1,10 @@
+{
+  "agents": {
+    "linkedin_post_generator": {
+      "agent_id": "698bf2547555c8747a892fc8",
+      "name": "LinkedIn Post Generator Agent",
+      "type": "single",
+      "has_image_output": true
+    }
+  }
+}

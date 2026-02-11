@@ -1,0 +1,22 @@
+{
+  "agent_name": "LinkedIn Post Generator Agent",
+  "agent_id": "698bf2547555c8747a892fc8",
+  "test_input": "How AI is transforming the future of work",
+  "response": {
+    "raw_text": "Here's a high-engagement LinkedIn post on \"How AI is Transforming the Future of Work,\" accompanied by a professional, eye-catching image to maximize scroll-stopping power:\n\n---\n\n**AI is not just changing the workplace—it's redefining it entirely!**\n\nFrom automating repetitive tasks to revolutionizing how we collaborate, Artificial Intelligence is the catalyst behind a future of work we're still learning to imagine. In my career journey, I've seen processes transform and new roles emerge, as companies embrace intelligent automation and data-driven decisions for the first time.\n\nHere's how AI is shaping tomorrow's workforce:\n- Automating manual, repetitive tasks—freeing up teams for creative and strategic work\n- Elevating decision-making through real-time insights and predictive analytics\n- Enabling seamless remote collaboration with smart tools\n- Creating new career paths in AI ethics, prompt engineering, and data stewardship\n- Personalizing employee learning and development\n\nThe key takeaway? Adaptability and continuous learning will be the most in-demand skills of the AI-powered era.\n\nHow is AI transforming your industry or daily work? Share your experience below—let's discuss!\n\n#FutureOfWork #ArtificialIntelligence #DigitalTransformation #AIinBusiness #Innovation\n\n---\n\n**Professional Image:**\nClick or download below to use with your post:![AI is Shaping the Future of Work - Professional LinkedIn Image](https://url-shortner.studio.lyzr.ai/fb0a1426)\n\nLet me know if you'd like variations or further customization!"
+  },
+  "module_outputs": null,
+  "field_types": {
+    "response.raw_text": "string"
+  },
+  "status": "failed",
+  "validation_errors": [
+    "Response is not valid JSON",
+    "Agent returned raw_text string instead of structured response",
+    "Missing required fields: status, result, metadata",
+    "module_outputs is null - image generation artifacts not captured"
+  ],
+  "notes": "The agent is returning a plain text response instead of a properly structured JSON response. The response should include: 1) status field (success/error), 2) result object with post_text, image_prompt, character_count, hashtags, hook, cta, 3) module_outputs.artifact_files array containing generated image data with file_url, name, format_type, and artifact_id. Current response only contains raw_text without structured fields or image artifacts.",
+  "timestamp": "2026-02-11T03:10:08Z",
+  "test_result": "FAILED"
+}
